@@ -1,0 +1,7 @@
+model,season,hits,strikeouts,walks,earned_runs
+ridge,2025,0.078,0.189,0.05,0.033
+ridge,2026,0.136,0.223,0.072,0.042
+random forest,2025,0.08,0.189,0.049,0.032
+random forest,2026,0.139,0.235,0.069,0.04
+lightgbm,2025,0.082,0.192,0.05,0.033
+lightgbm,2026,0.14,0.236,0.07,0.035

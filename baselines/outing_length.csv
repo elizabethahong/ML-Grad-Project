@@ -1,0 +1,11 @@
+season,model,hits_rmse,strikeouts_rmse,walks_rmse,earned_runs_rmse,hits_r2,strikeouts_r2,walks_r2,earned_runs_r2,bf_rmse,bf_r2,bf_sd
+2025,lightgbm (direct),2.129,2.221,1.256,1.952,0.082,0.192,0.05,0.033,,,
+2025,two-stage (bf x rate),2.13,2.222,1.255,1.95,0.081,0.191,0.053,0.035,,,
+2025,direct + predicted bf,2.128,2.221,1.256,1.952,0.082,0.191,0.05,0.032,,,
+2025,oracle: actual bf known,1.984,2.111,1.248,1.928,0.202,0.27,0.062,0.056,,,
+2025,batters faced model,,,,,,,,,3.62,0.33,4.423
+2026,lightgbm (direct),2.119,2.178,1.263,1.955,0.14,0.236,0.07,0.035,,,
+2026,two-stage (bf x rate),2.115,2.175,1.26,1.949,0.143,0.238,0.074,0.041,,,
+2026,direct + predicted bf,2.116,2.177,1.261,1.95,0.142,0.236,0.073,0.04,,,
+2026,oracle: actual bf known,1.947,2.052,1.249,1.932,0.274,0.321,0.09,0.058,,,
+2026,batters faced model,,,,,,,,,3.81,0.462,5.194
